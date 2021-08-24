@@ -6,3 +6,8 @@ Pagination is completely handled by Apollo-GraphQL (i.e. partial data retrieved 
 Header bar automatically hides on scroll down (returns on scroll up)
 
 ![Pokedex end](https://i.ibb.co/mcTqZPb/graph-QL-pokedex-2.png)
+
+Clicking on a grid opens a modal that displays the full stats of the Pokemon.
+This is a separate GraphQL API call.
+
+![](https://i.ibb.co/P1xhXrZ/graph-QL-selected.png)
